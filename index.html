@@ -7,12 +7,7 @@
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600&display=swap"
-      rel="stylesheet"
-    />
+    <link rel="canonical" href="https://shivangdholaria.github.io/" />
     <title>Shivang Dholaria | Backend & Full-Stack Engineer</title>
     <meta
       name="description"
@@ -37,6 +32,15 @@
       content="Backend-leaning full-stack engineer modernizing regulated systems in insurance and healthcare. Java, Spring Boot, Python, React, AWS, CI/CD."
     />
     <meta name="twitter:image" content="https://shivangdholaria.github.io/logo-gold.png" />
+
+    <script>
+      // Animations run only under html.motion: never for visitors who ask for reduced motion,
+      // and never without IntersectionObserver. Without the class the page renders fully at rest.
+      // Set here, before the first paint, so the prerendered page never flashes.
+      if ("IntersectionObserver" in window && matchMedia("(prefers-reduced-motion: no-preference)").matches) {
+        document.documentElement.classList.add("motion");
+      }
+    </script>
   </head>
   <body>
     <div id="root"></div>

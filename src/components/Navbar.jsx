@@ -116,7 +116,7 @@ const Navbar = () => {
           ))}
           <ResumeButton
             label="Download resume"
-            onDone={() => setOpen(false)}
+            onClick={() => setOpen(false)}
             className="btn btn-primary mt-6 w-full justify-center"
           />
         </div>

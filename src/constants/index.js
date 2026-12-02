@@ -1,7 +1,5 @@
 // All site copy lives here.
 
-export const base = import.meta.env.BASE_URL; // for files in /public, e.g. the photo below
-
 export const profile = {
   name: "Shivang Dholaria",
   role: "Backend engineer",
@@ -14,7 +12,7 @@ export const profile = {
   headlineAccent: "run on.",
   tagline:
     "Java, Spring Boot and Python for insurance and healthcare, shipped without breaking what already works. Right now: the policy platform agents and underwriters use every day at Surya Insurance.",
-  // Drop a square portrait into /public (e.g. me.jpg) and set: photo: `${base}me.jpg`.
+  // Drop a square portrait into /public (e.g. me.jpg) and set: photo: "me.jpg".
   // Until then the hero shows what I'm building now (the `pipeline` below) in its place.
   photo: null,
 };

@@ -4,14 +4,18 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
+    "predev": "npm run resume",
     "dev": "vite",
-    "build": "vite build",
+    "prebuild": "npm run resume",
+    "build": "vite build && node scripts/prerender.mjs",
     "lint": "eslint . --ext js,jsx --report-unused-disable-directives --max-warnings 0",
     "preview": "vite preview",
-    "resume": "node scripts/resume-preview.mjs"
+    "resume": "node scripts/build-resume.mjs"
   },
   "dependencies": {
     "@emailjs/browser": "^4.3.3",
+    "@fontsource-variable/inter-tight": "^5.3.0",
+    "@fontsource/instrument-serif": "^5.3.0",
     "@fontsource/lato": "^5.2.5",
     "@react-pdf/renderer": "^4.3.0",
     "react": "^18.2.0",
